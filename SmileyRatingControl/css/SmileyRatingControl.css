@@ -1,0 +1,23 @@
+.div-inline{
+    display: inline-block;
+}
+
+.icon-Selected{
+    opacity: 1;
+    font-size: 2rem;
+}
+
+.icon-NormalDisplay{
+    opacity: 0.5;
+    font-size: 1.5rem;
+}
+
+.icon-HoverDisplay{
+    opacity: 1;
+    font-size: 2rem;
+}
+
+
+.icon-clickable {
+    cursor: pointer;
+}
